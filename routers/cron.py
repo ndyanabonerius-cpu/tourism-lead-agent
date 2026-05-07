@@ -6,7 +6,7 @@ import os
 
 router = APIRouter(prefix="/cron", tags=["cron"])
 
-CRON_SECRET = <redacted type="Generic Secret Assignment" />"CRON_SECRET", "")
+CRON_SECRET = os.getenv("CRON_SECRET", "")
 
 
 def _auth(secret: str):
